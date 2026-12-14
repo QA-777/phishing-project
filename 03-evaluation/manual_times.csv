@@ -3,5 +3,5 @@ email,manual_min,tool_analyst_min,manual_indicators_count,notes
 02_phish_attach.eml,21.27,1.05,5, (21m 16s manual vs 63.10s tool)
 03_phish_bec.eml,11.63,0.79,3, (11m 38s manual vs 47.62s tool)
 04_phish_local.eml,11.78,1.07,3, (11m 47s manual vs 63.91s tool)
-05_benign_newsletter.eml,11.87,0.82,0,Momen (11m 52s manual vs 49.14s tool)
+05_benign_newsletter.eml,11.87,0.82,0, (11m 52s manual vs 49.14s tool)
 06_benign_pdf.eml,9.63,0.80,0, (09m 38s manual vs 48.23s tool)
