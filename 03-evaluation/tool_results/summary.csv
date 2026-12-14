@@ -1,0 +1,7 @@
+file,verdict,score,findings,seconds
+01_phish_cred.eml,Suspicious,58,5,63.34
+02_phish_attach.eml,Likely malicious,64,5,63.1
+03_phish_bec.eml,Suspicious,33,3,47.62
+04_phish_local.eml,Suspicious,30,3,63.91
+05_benign_newsletter.eml,Low risk,0,0,49.14
+06_benign_pdf.eml,Low risk,0,0,48.23

@@ -1,0 +1,7 @@
+email,manual_min,tool_analyst_min,manual_indicators_count,notes
+01_phish_cred.eml,,,,
+02_phish_attach.eml,,,,
+03_phish_bec.eml,,,,
+04_phish_local.eml,,,,
+05_benign_newsletter.eml,,,,
+06_benign_pdf.eml,,,,
