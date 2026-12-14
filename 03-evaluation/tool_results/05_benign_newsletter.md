@@ -1,5 +1,5 @@
 # PhishTriage Report — 05_benign_newsletter.eml
-- **Verdict:** Low risk | **Score:** 0/100 | **Time:** 49.14s
+- **Verdict:** Low risk | **Score:** 0/100 | **Time:** 47.38s
 - **Subject:** ‫ودّع العام بجهاز Galaxy جديد وفرصة للربح!‬ | **From:** Samsung Electronics Levant `<samsungelectronics@levant[.]email[.]samsung[.]com>`
 - **Auth:** SPF=`pass`, DKIM=`pass`, DMARC=`pass`
 - **ATT&CK:** None mapped

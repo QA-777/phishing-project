@@ -1,5 +1,5 @@
 # PhishTriage Report — 06_benign_pdf.eml
-- **Verdict:** Low risk | **Score:** 0/100 | **Time:** 48.23s
+- **Verdict:** Low risk | **Score:** 0/100 | **Time:** 62.82s
 - **Subject:** تأكيد طلبك للمنتج "Spotify Premium" / Your order confirmation for "Spotify Premium" | **From:** Spotify `<no-reply@spotify[.]com>`
 - **Auth:** SPF=`pass`, DKIM=`pass`, DMARC=`pass`
 - **ATT&CK:** None mapped
@@ -21,8 +21,8 @@
 - rdap (rdap.org) -> ok
 - virustotal (www.virustotal.com) -> ok
 - urlscan (urlscan.io) -> ok
-- rdap (rdap.org) -> cache_hit
-- virustotal (www.virustotal.com) -> cache_hit
-- urlscan (urlscan.io) -> cache_hit
+- rdap (rdap.org) -> ok
+- virustotal (www.virustotal.com) -> ok
+- urlscan (urlscan.io) -> ok
 - virustotal (www.virustotal.com) -> ok
 - virustotal (www.virustotal.com) -> http_404

@@ -1,5 +1,5 @@
 # PhishTriage Report — 04_phish_local.eml
-- **Verdict:** Suspicious | **Score:** 30/100 | **Time:** 63.91s
+- **Verdict:** Suspicious | **Score:** 30/100 | **Time:** 63.64s
 - **Subject:** rodrigo-f-p ⭐ 4.7/5 Rating: OKX Web3 Extension on Chrome Web Store | **From:** OKX Extension `<hpaymonitorplatform@handpay[.]com[.]cn>`
 - **Auth:** SPF=`none`, DKIM=`fail`, DMARC=`none`
 - **ATT&CK:** T1566.002 — Spearphishing Link

@@ -1,5 +1,5 @@
 # PhishTriage Report — 01_phish_cred.eml
-- **Verdict:** Suspicious | **Score:** 58/100 | **Time:** 63.34s
+- **Verdict:** Suspicious | **Score:** 58/100 | **Time:** 62.82s
 - **Subject:** YOUR UNCLAIMED FUND!!!  | **From:** Edwin Castro `<edwincastro@es-architect[.]com>`
 - **Auth:** SPF=`none`, DKIM=`none`, DMARC=`none`
 - **ATT&CK:** T1566.002 — Spearphishing Link, T1566 — Phishing (BEC / Freemail Reply-To Redirection)

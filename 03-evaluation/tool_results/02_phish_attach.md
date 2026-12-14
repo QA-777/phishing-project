@@ -1,5 +1,5 @@
 # PhishTriage Report — 02_phish_attach.eml
-- **Verdict:** Likely malicious | **Score:** 64/100 | **Time:** 63.1s
+- **Verdict:** Likely malicious | **Score:** 64/100 | **Time:** 62.98s
 - **Subject:** Your payment could be returned as ... | **From:** Get Your YETI Beach Lounge Wagon #87 `<indiamoveasone@procam[.]in>`
 - **Auth:** SPF=`pass`, DKIM=`pass`, DMARC=`pass`
 - **ATT&CK:** T1566.002 — Spearphishing Link, T1566.001 — Spearphishing Attachment

@@ -1,5 +1,5 @@
 # PhishTriage Report — 03_phish_bec.eml
-- **Verdict:** Suspicious | **Score:** 33/100 | **Time:** 47.62s
+- **Verdict:** Suspicious | **Score:** 33/100 | **Time:** 47.23s
 - **Subject:** Rp | **From:** Ms.Yuliia `<00001795@ipresspublicas[.]gob[.]pe>`
 - **Auth:** SPF=`pass`, DKIM=`none`, DMARC=`bestguesspass`
 - **ATT&CK:** T1566 — Phishing (BEC / Freemail Reply-To Redirection)
